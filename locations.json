@@ -1,20 +1,84 @@
 {
-  "kind": "heritage_city_reference",
-  "note": "These are city reference points, not verified gym or training locations.",
+  "kind": "lethwei_training_directory",
+  "note": "Publicly discoverable Lethwei gyms, clubs, and training providers collected from official sites or official channels. Exact training addresses may change; confirm directly before visiting.",
   "locations": [
     {
-      "id": "yangon",
-      "name": "Yangon",
+      "id": "thut-ti-yangon",
+      "name": "Thut Ti Lethwei Club",
+      "city": "Yangon",
       "country": "Myanmar",
       "lat": 16.8409,
-      "lng": 96.1735
+      "lng": 96.1735,
+      "type": "Club",
+      "summary": "Historic Yangon training club associated with Sayar Win Zin Oo and Thut Ti Lethwei Global.",
+      "sourceLabel": "Official club / academy",
+      "sourceUrl": "https://thuttilethwei.com/",
+      "mapNote": "Map opens to Yangon city reference. Confirm the current training location directly with the club before visiting."
     },
     {
-      "id": "mandalay",
-      "name": "Mandalay",
+      "id": "top-one-yangon",
+      "name": "Top One Lethwei Club",
+      "city": "North Dagon, Yangon",
       "country": "Myanmar",
-      "lat": 21.9588,
-      "lng": 96.0891
+      "lat": 16.9036,
+      "lng": 96.1915,
+      "type": "Gym",
+      "summary": "Modern full-contact Lethwei club with multiple daily sessions in North Dagon Township.",
+      "sourceLabel": "Official website",
+      "sourceUrl": "https://toponelethweiclub.com/?page_id=18",
+      "mapNote": "Map opens near North Dagon Township based on the club's published location. Please verify the exact address before visiting."
+    },
+    {
+      "id": "phoenix-yangon",
+      "name": "Phoenix Myanmar Lethwei Boxing Gym",
+      "city": "Yangon",
+      "country": "Myanmar",
+      "lat": 16.7871,
+      "lng": 96.1784,
+      "type": "Gym",
+      "summary": "Traditional Myanmar Lethwei boxing gym near Thein Phyu Stadium, referenced by its official channel.",
+      "sourceLabel": "Official YouTube channel",
+      "sourceUrl": "https://www.youtube.com/watch?v=BqyqIl42fAQ",
+      "mapNote": "Map opens near Thein Phyu Stadium from the gym's published location description. Please verify exact entry details locally."
+    },
+    {
+      "id": "nine-yangon",
+      "name": "Nine Lethwei Club",
+      "city": "Yangon",
+      "country": "Myanmar",
+      "lat": 16.8244,
+      "lng": 96.1396,
+      "type": "Club",
+      "summary": "Yangon-based Lethwei club publicizing events and club activity from Novotel Yangon Max.",
+      "sourceLabel": "Official club channel",
+      "sourceUrl": "https://www.youtube.com/watch?v=dQ2jY4-DsBs",
+      "mapNote": "Map opens near Novotel Yangon Max based on the club's published venue details. Confirm training schedules directly with the club."
+    },
+    {
+      "id": "santa-monica-striking",
+      "name": "Santa Monica Striking",
+      "city": "Santa Monica, California",
+      "country": "United States",
+      "lat": 34.0195,
+      "lng": -118.4912,
+      "type": "Gym",
+      "summary": "Santa Monica gym listed by LETHWEI\u2122 as offering Lethwei alongside Muay Thai, boxing, BJJ and MMA.",
+      "sourceLabel": "Official site / LETHWEI\u2122 directory",
+      "sourceUrl": "https://santamonicastriking.com/",
+      "mapNote": "Map opens to Santa Monica city reference. Confirm current Lethwei class availability directly with the gym."
+    },
+    {
+      "id": "wyoming-lethwei-association",
+      "name": "Wyoming Lethwei Association",
+      "city": "Cheyenne, Wyoming",
+      "country": "United States",
+      "lat": 41.14,
+      "lng": -104.8202,
+      "type": "Association / Gym",
+      "summary": "US-based Lethwei training and competition hub listed by the official LETHWEI\u2122 gym directory.",
+      "sourceLabel": "LETHWEI\u2122 directory",
+      "sourceUrl": "https://www.lethwei.com/gyms",
+      "mapNote": "Map opens to Cheyenne city reference. Confirm current venue details and legal status directly before visiting."
     }
   ]
 }
