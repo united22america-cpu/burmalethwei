@@ -12,3 +12,5 @@
 .ac-filters {display:flex;gap:.5rem;flex-wrap:wrap;}.ac-filters button {padding:.5rem .85rem;border:1px solid var(--heritage-line);background:#f8e6bc;color:var(--heritage-ink);cursor:pointer;}.ac-filters button[aria-pressed=true]{background:var(--heritage-red);color:#fff2d5;}
 .ac-premium {border-top:4px double var(--heritage-line);}.academy-page footer {padding:1.5rem 5%;}
 @media(max-width:650px){.ac-hero{grid-template-columns:1fr;}.ac-hero img{max-width:240px;}.ac-header nav{display:flex!important;}}
+
+.ac-art{height:175px;background:#efdbb3;border:1px solid var(--heritage-line);overflow:hidden;display:grid;place-items:center}.ac-art img{height:100%;max-width:100%;object-fit:contain}.ac-topic:not(:has(img[src$=".svg"])) .ac-art img{animation:guide-idle 5s ease-in-out infinite}@keyframes guide-idle{50%{transform:translateY(-3px)}}@media(prefers-reduced-motion:reduce){.ac-art img{animation:none!important}.ac-art img[src$=".svg"]{content:url("assets/academy-guide.webp")}}
