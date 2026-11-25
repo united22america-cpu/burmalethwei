@@ -1,0 +1,20 @@
+{
+  "kind": "heritage_city_reference",
+  "note": "These are city reference points, not verified gym or training locations.",
+  "locations": [
+    {
+      "id": "yangon",
+      "name": "Yangon",
+      "country": "Myanmar",
+      "lat": 16.8409,
+      "lng": 96.1735
+    },
+    {
+      "id": "mandalay",
+      "name": "Mandalay",
+      "country": "Myanmar",
+      "lat": 21.9588,
+      "lng": 96.0891
+    }
+  ]
+}
